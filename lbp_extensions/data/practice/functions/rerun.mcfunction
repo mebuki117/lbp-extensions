@@ -40,10 +40,12 @@ execute as @e[tag=removal_filter] run data merge entity @s {Health:0.0f, DeathLo
 kill @e[tag=removal_filter]
 
 # Clear the last bastion generated without terrain to make room for the next one
-execute if score terrain settings matches 1 positioned 0 128 0 run function practice:_start/terrain/clear_bastion
+execute if score terrain settings matches 1..2 positioned 0 128 0 run function practice:_start/terrain/clear_bastion
 
 # If terrain is disabled, generate the floor for the bastion
-execute if score terrain settings matches 1 if score rerun_terrain settings matches 1 positioned 0 127 0 run function practice:_start/terrain/place_floor
+execute if score terrain settings matches 2 if score rerun_terrain settings matches 1 positioned 0 127 0 run function practice:_start/terrain/place_floor
+
+execute if score terrain settings matches 1 positioned 0 128 0 run function lbp_ext:buried/fill
 
 # If rerun terrain is enabled in settings, reload the bastion and terrain
 execute if score stables_guarantee_good_gap bastion.settings matches 0 run function practice:_start/stables_gap_override

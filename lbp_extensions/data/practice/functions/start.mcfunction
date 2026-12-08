@@ -25,11 +25,11 @@ execute if score editing_loadout practice matches 1 run function practice:signs/
 
 # If terrain is enabled, teleport to a random location in the world
 execute if score terrain settings matches 0 run function practice:_start/find_valid_location
-execute if score terrain settings matches 1 run tp @s 0 512 0
+execute if score terrain settings matches 1..2 run tp @s 0 512 0
 
 # Create a chunk-aligned marker to generate the bastion
 execute if score terrain settings matches 0 at @s positioned ~ 32 ~ run function practice:_start/create_aligned_marker
-execute if score terrain settings matches 1 at @s positioned 0 128 0 run function practice:_start/create_aligned_marker
+execute if score terrain settings matches 1..2 at @s positioned 0 128 0 run function practice:_start/create_aligned_marker
 
 function practice:_start/wait_for_marker
 

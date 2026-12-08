@@ -1,0 +1,43 @@
+gamerule doTileDrops false
+fill ~-64 ~0 ~-64 ~63 ~1 ~63 air
+fill ~-64 ~2 ~-64 ~63 ~3 ~63 air
+fill ~-64 ~4 ~-64 ~63 ~5 ~63 air
+fill ~-64 ~6 ~-64 ~63 ~7 ~63 air
+fill ~-64 ~8 ~-64 ~63 ~9 ~63 air
+fill ~-64 ~10 ~-64 ~63 ~11 ~63 air
+fill ~-64 ~12 ~-64 ~63 ~13 ~63 air
+fill ~-64 ~14 ~-64 ~63 ~15 ~63 air
+fill ~-64 ~16 ~-64 ~63 ~17 ~63 air
+fill ~-64 ~18 ~-64 ~63 ~19 ~63 air
+fill ~-64 ~20 ~-64 ~63 ~21 ~63 air
+fill ~-64 ~22 ~-64 ~63 ~23 ~63 air
+fill ~-64 ~24 ~-64 ~63 ~25 ~63 air
+fill ~-64 ~26 ~-64 ~63 ~27 ~63 air
+fill ~-64 ~28 ~-64 ~63 ~29 ~63 air
+fill ~-64 ~30 ~-64 ~63 ~31 ~63 air
+fill ~-64 ~32 ~-64 ~63 ~33 ~63 air
+fill ~-64 ~34 ~-64 ~63 ~35 ~63 air
+fill ~-64 ~36 ~-64 ~63 ~37 ~63 air
+fill ~-64 ~38 ~-64 ~63 ~39 ~63 air
+fill ~-64 ~40 ~-64 ~63 ~41 ~63 air
+fill ~-64 ~42 ~-64 ~63 ~43 ~63 air
+fill ~-64 ~44 ~-64 ~63 ~45 ~63 air
+fill ~-64 ~46 ~-64 ~63 ~47 ~63 air
+fill ~-64 ~48 ~-64 ~63 ~49 ~63 air
+fill ~-64 ~50 ~-64 ~63 ~51 ~63 air
+fill ~-64 ~52 ~-64 ~63 ~53 ~63 air
+fill ~-64 ~54 ~-64 ~63 ~55 ~63 air
+fill ~-64 ~56 ~-64 ~63 ~57 ~63 air
+fill ~-64 ~58 ~-64 ~63 ~59 ~63 air
+fill ~-64 ~60 ~-64 ~63 ~61 ~63 air
+fill ~-64 ~62 ~-64 ~63 ~63 ~63 air
+fill ~-64 ~64 ~-64 ~63 ~65 ~63 air
+fill ~-64 ~66 ~-64 ~63 ~67 ~63 air
+fill ~-64 ~68 ~-64 ~63 ~69 ~63 air
+fill ~-64 ~70 ~-64 ~63 ~71 ~63 air
+fill ~-64 ~72 ~-64 ~63 ~73 ~63 air
+fill ~-64 ~74 ~-64 ~63 ~75 ~63 air
+fill ~-64 ~76 ~-64 ~63 ~77 ~63 air
+fill ~-64 ~78 ~-64 ~63 ~79 ~63 air
+gamerule doTileDrops true
+scoreboard players set #buried_roof settings 0

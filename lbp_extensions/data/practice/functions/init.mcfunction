@@ -1,6 +1,8 @@
 scoreboard objectives add settings dummy
 execute unless score bastion settings = bastion settings run scoreboard players set bastion settings 0
 execute unless score terrain settings = terrain settings run scoreboard players set terrain settings 0
+execute unless score #terrain_v3 settings matches 1 if score terrain settings matches 1 run scoreboard players set terrain settings 2
+scoreboard players set #terrain_v3 settings 1
 execute unless score natural_mobs settings = natural_mobs settings run scoreboard players set natural_mobs settings 1
 execute unless score piedar settings = piedar settings run scoreboard players set piedar settings 0
 execute unless score rerun_terrain settings = rerun_terrain settings run scoreboard players set rerun_terrain settings 0

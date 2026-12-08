@@ -5,7 +5,8 @@ execute in the_nether run forceload remove all
 forceload add ~-80 ~-80 ~80 ~80
 
 # If terrain is disabled, clear the last generated bastion at [0, 0]
-execute if score terrain settings matches 1 positioned 0 128 0 run function practice:_start/terrain/clear_bastion
+execute if score terrain settings matches 1..2 positioned 0 128 0 run function practice:_start/terrain/clear_bastion
+execute if score terrain settings matches 1..2 if score #buried_roof settings matches 1 positioned 0 128 0 run function lbp_ext:buried/clear
 
 # Get the bastion type
 execute if score bastion settings matches 0 run scoreboard players set max bastion.rng 4
@@ -22,7 +23,9 @@ function practice:_start/get_rotation
 function practice:_start/set_chunk_aligned_rotation
 
 # If terrain is disabled, generate the floor for the bastion
-execute if score terrain settings matches 1 positioned 0 127 0 run function practice:_start/terrain/place_floor
+execute if score terrain settings matches 2 positioned 0 127 0 run function practice:_start/terrain/place_floor
+
+execute if score terrain settings matches 1 positioned 0 128 0 run function lbp_ext:buried/fill
 
 # Remove lava from the terrain
 execute if score terrain settings matches 0 run function practice:_start/terrain/remove_lava
@@ -42,7 +45,7 @@ execute if score stables_guarantee_triple bastion.settings matches 1 run functio
 execute if score bridge_guarantee_triple bastion.settings matches 1 run function practice:_start/bridge_override
 
 execute if score terrain settings matches 0 positioned ~ 32 ~ run function bastionbuilder:generate
-execute if score terrain settings matches 1 positioned 0 128 0 run function bastionbuilder:generate
+execute if score terrain settings matches 1..2 positioned 0 128 0 run function bastionbuilder:generate
 
 execute if score stables_guarantee_good_gap bastion.settings matches 0 run function practice:_start/stables_gap_restore
 execute if score stables_guarantee_triple bastion.settings matches 1 run function practice:_start/stables_rampart_restore
@@ -69,8 +72,8 @@ execute if score orig_c_stables_right_rampart bastion.temp matches 0..3 run scor
 
 
 # If terrain is disabled, save the current no-terrain bastion info
-execute if score terrain settings matches 1 run scoreboard players operation cur_bastion_no_t practice = bastion_type bastion.temp
-execute if score terrain settings matches 1 run scoreboard players operation cur_rotation_no_t practice = bastion_rotation bastion.temp
+execute if score terrain settings matches 1..2 run scoreboard players operation cur_bastion_no_t practice = bastion_type bastion.temp
+execute if score terrain settings matches 1..2 run scoreboard players operation cur_rotation_no_t practice = bastion_rotation bastion.temp
 
 # Check if the chunk_aligned marker is at a block center (.5) or block corner (.0)
 execute as @e[tag=chunk_aligned, limit=1] store result score #is_centered practice run data get entity @s Pos[0] 2

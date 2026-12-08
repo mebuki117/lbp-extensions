@@ -17,8 +17,8 @@
 # Spawnpoint Distance: (0: Random, 1: 0 Blocks, 2: 25 Blocks, 3: 50 Blocks, 4: 75 Blocks, 5: 100 Blocks)
 # scoreboard players set spawnpoint_dist settings 3
 
-# Terrain: (0: Enabled, 1: Disabled)
-# scoreboard players set terrain settings 1
+# Terrain: (0: Enabled, 1: Buried, 2: Disabled)
+# scoreboard players set terrain settings 2
 
 # Gold Block Chances: (0: Default, 1: High-Roll, 2: Always)
 # scoreboard players set random_gold bastion.settings 0

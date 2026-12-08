@@ -79,8 +79,8 @@ execute if score spawnpoint_units settings matches 11.. run scoreboard players s
 execute if score spawnpoint_units settings matches ..-1 run scoreboard players set spawnpoint_units settings 10
 execute if score random_gold bastion.settings matches 3.. run scoreboard players set random_gold bastion.settings 0
 execute if score random_gold bastion.settings matches ..-1 run scoreboard players set random_gold bastion.settings 2
-execute if score terrain settings matches 2.. run scoreboard players set terrain settings 0
-execute if score terrain settings matches ..-1 run scoreboard players set terrain settings 1
+execute if score terrain settings matches 3.. run scoreboard players set terrain settings 0
+execute if score terrain settings matches ..-1 run scoreboard players set terrain settings 2
 execute if score spawnpoint_dist settings matches 7.. run scoreboard players set spawnpoint_dist settings 0
 execute if score spawnpoint_dist settings matches ..-1 run scoreboard players set spawnpoint_dist settings 6
 execute if score piedar settings matches 3.. run scoreboard players set piedar settings 0
