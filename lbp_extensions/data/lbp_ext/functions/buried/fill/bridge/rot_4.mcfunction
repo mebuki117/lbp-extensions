@@ -1,3 +1,5 @@
+execute if score practice_floor settings matches 0 run fill ~-26 ~-3 ~41 ~57 ~-1 ~-33 netherrack
+execute if score practice_floor settings matches 1 run fill ~-26 ~-3 ~41 ~57 ~-1 ~-33 lava
 fill ~-26 ~0 ~41 ~57 ~4 ~-33 netherrack
 fill ~-26 ~5 ~41 ~57 ~9 ~-33 netherrack
 fill ~-26 ~10 ~41 ~57 ~14 ~-33 netherrack
